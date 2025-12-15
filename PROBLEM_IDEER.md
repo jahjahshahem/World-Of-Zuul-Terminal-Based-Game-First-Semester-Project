@@ -1,0 +1,3 @@
+Vores ideer til "World Of Zuul" program  har udgangspunkt i FN's Verdensmål (Livet på land og Havet).
+---
+Vi talte om, at vi havde en mand (gartner) som render rundt og rydder op i naturen, hvor  han får "experience points" for hver stykke skrald han samler op. Ved at samle skrald op fra naturen, får han også mønter, som han kan bruge til at opgradere sit grej, og samle endnu mere skrald op. Vi har ikke konkluderet, om spillet skal fortsætte i ubegrænset tid (prestige) eller om der kommer en  slutning hvor problemet bliver løst. En ide kunne være at man havde en timer til at rydde et bestemt antal skrald væk, og hvis ikke den bliver overholdt, slutter spillet. Der blev snakket om at implementere en AI API som står for evt en ny tekst så spillet ikke bliver "kedeligt". 
